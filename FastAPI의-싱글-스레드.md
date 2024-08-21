@@ -15,7 +15,7 @@ Thread 는 Process 하위에 종속되는 보다 작은 단위이고, 각 쓰레
 
 # 동시성 vs 병렬성
 ## 동시성 (Concurrency)
-동시성 프로그래밍은 말 그대로 동시에 여러 작업을 수행하는 것이다. 하지만 눈으로 보기에 동시에 실행되는 것이지, 사실 시분할(Time Sharing System) 기법을 활용하여 여러 작업을 조금씩 나누어서 번갈아가며 실행하는 것이다.
+동시성 프로그래밍은 말 그대로 동시에 여러 작업을 수행하는 것이다. 하지만 눈으로 보기에 동시에 실행되는 것이지, 사실 시분할 기법(Time Sharing System)을 활용하여 여러 작업을 조금씩 나누어서 번갈아가며 실행하는 것이다.
 
 ![image](https://github.com/user-attachments/assets/8a83acd5-a5c2-4dfc-b012-2f4be7a79b9e)
 
