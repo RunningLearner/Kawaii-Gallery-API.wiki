@@ -1,3 +1,29 @@
+# 시퀀스 다이어그램
+```mermaid
+sequenceDiagram
+    participant FlutterApp as Flutter App
+    participant FastAPIServer as FastAPI Server
+    participant Database as Database
+    participant FirebaseFCM as Firebase FCM
+
+    FlutterApp->>FirebaseFCM: 1. FCM Token 요청
+    FirebaseFCM-->>FlutterApp: FCM Token 발급
+    
+    FlutterApp->>FastAPIServer: 2. 서버에 Token 전송
+    FastAPIServer->>Database: 3. Token 저장
+    
+    Liking User->>FastAPIServer: 4. 게시글에 좋아요 클릭
+    FastAPIServer->>Database: 5. 해당 게시글 사용자의 FCM Token 쿼리
+    
+    Database-->>FastAPIServer: FCM Token 반환
+    FastAPIServer->>FirebaseFCM: 6. FCM 알림 요청
+    FirebaseFCM-->>FlutterApp: 7. 알림 전송
+    
+    FlutterApp-->>Author User: 8. 알림 표시
+
+
+```
+
 # Q. 사용자컬렉션에서 관리할까? 아니면 토큰 컬렉션을 따로 관리해야할까?
 
 사용자의 FCM 토큰을 관리하는 방법 
