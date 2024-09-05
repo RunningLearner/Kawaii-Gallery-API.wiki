@@ -15,8 +15,8 @@
 
 #### 3. 실습 계획
 - 실습 1
-  - [ ] Redis 기본 개념 학습 (캐싱, 데이터 구조 등)
-  - [ ] Redis 설치 및 로컬 환경에서 Redis 서버 실행하기
+  - [x] Redis 기본 개념 학습 (캐싱, 데이터 구조 등)
+  - [x] Redis 설치 및 로컬 환경에서 Redis 서버 실행하기
 
 - 실습 2
   - [ ] Python redis-py 라이브러리 설치 및 기본 연결 설정
@@ -79,4 +79,4 @@
 추후에 캐시 사용량이 많아지면 아키텍쳐를 검토하여 고가용성을 확보해야할 수 있음
 
 ### Redis 설치 및 로컬 환경에서 Redis 서버 실행하기
-- [Repo]()
+- [Repo](https://github.com/RunningLearner/Redis_UL.git)
