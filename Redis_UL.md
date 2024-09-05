@@ -6,7 +6,7 @@
   - 영상
     - [파이썬 클라이언트 사용법](https://www.youtube.com/watch?v=-KWSbCXIRRQ&t=2s)
   - 문서
-    - [공식문서](https://redis.io/learn/develop/python/fastapi)
+    - [공식문서 redis with fastapi](https://redis.io/learn/develop/python/fastapi)
     - [Redis-py](https://redis.readthedocs.io/en/stable/examples.html)
 
 #### 2. 실천 전략
