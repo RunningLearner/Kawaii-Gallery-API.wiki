@@ -38,7 +38,7 @@
   - [x] Redis를 캐시로 사용할 때 발생할 수 있는 Cache-Aside, Write-Through, Write-Behind 패턴에 대한 이해
 
 - 실습 6
-  - [ ] Redis의 WATCH와 MULTI/EXEC 명령어를 사용하여 트랜잭션 구현
+  - [x] Redis의 WATCH와 MULTI/EXEC 명령어를 사용하여 트랜잭션 구현
 
 #### 4. 실습 회고
 - 실습에서 실패한 원인 분석
